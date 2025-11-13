@@ -1,0 +1,5 @@
+2025-11-12 19:02:15 - Bloqueado IP não autorizado: 35.245.20.104
+2025-11-12 19:03:44 - Bloqueado IP não autorizado: 35.245.20.104
+2025-11-12 19:04:15 - Webhook recebido de IP 35.186.182.146: {"action":"payment.updated","api_version":"v1","data":{"id":"123456"},"date_created":"2021-11-01T02:02:02Z","id":"123456","live_mode":false,"type":"payment","user_id":153770704}
+2025-11-12 19:04:15 - MP Webhook: topic=payment, id=123456
+2025-11-12 19:04:16 - Modo teste: ID 123456 inexistente (simulação).
